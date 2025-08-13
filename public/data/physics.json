@@ -1,0 +1,75 @@
+{
+  "topics": [
+    {
+      "id": "kinematics",
+      "name": "Kinematics",
+      "description": "Study of motion of objects without considering the forces that cause the motion."
+    },
+    {
+      "id": "laws-of-motion",
+      "name": "Laws of Motion",
+      "description": "Newton's laws of motion, which are three physical laws that, together, laid the foundation for classical mechanics."
+    }
+  ],
+  "quizzes": {
+    "kinematics": [
+      { "question": "What is the SI unit of displacement?", "options": ["Meter", "Kilogram", "Second", "Joule"], "answer": "Meter" },
+      { "question": "A car accelerates from rest to 20 m/s in 10 seconds. What is its acceleration?", "options": ["1 m/s²", "2 m/s²", "5 m/s²", "10 m/s²"], "answer": "2 m/s²" },
+      { "question": "What does the slope of a velocity-time graph represent?", "options": ["Displacement", "Speed", "Acceleration", "Time"], "answer": "Acceleration" },
+      { "question": "An object is thrown vertically upwards. At its highest point, its velocity is?", "options": ["Maximum", "Minimum", "Zero", "Constant"], "answer": "Zero" },
+      { "question": "Which of the following is a vector quantity?", "options": ["Speed", "Distance", "Mass", "Velocity"], "answer": "Velocity" },
+      { "question": "What is the acceleration due to gravity on Earth (approx.)?", "options": ["9.8 m/s²", "5.5 m/s²", "12.1 m/s²", "1.6 m/s²"], "answer": "9.8 m/s²" },
+      { "question": "Projectile motion is an example of?", "options": ["1D motion", "2D motion", "3D motion", "Circular motion"], "answer": "2D motion" },
+      { "question": "What is the formula for average speed?", "options": ["Total distance / Total time", "Total displacement / Total time", "Change in velocity / Time", "Mass x Acceleration"], "answer": "Total distance / Total time" },
+      { "question": "If an object moves with constant velocity, its acceleration is?", "options": ["Positive", "Negative", "Zero", "Infinite"], "answer": "Zero" },
+      { "question": "What is the study of motion called?", "options": ["Dynamics", "Statics", "Kinematics", "Optics"], "answer": "Kinematics" },
+      { "question": "The area under a speed-time graph represents?", "options": ["Acceleration", "Velocity", "Distance traveled", "Force"], "answer": "Distance traveled" },
+      { "question": "What is the initial velocity of an object starting from rest?", "options": ["1 m/s", "10 m/s", "-1 m/s", "0 m/s"], "answer": "0 m/s" },
+      { "question": "Which equation of motion relates final velocity, initial velocity, acceleration, and displacement?", "options": ["v = u + at", "s = ut + 0.5at²", "v² = u² + 2as", "F = ma"], "answer": "v² = u² + 2as" },
+      { "question": "A body moving in a circle with constant speed has?", "options": ["Constant velocity", "Constant acceleration", "Variable velocity", "Zero acceleration"], "answer": "Variable velocity" },
+      { "question": "What is the rate of change of displacement?", "options": ["Speed", "Velocity", "Acceleration", "Jerk"], "answer": "Velocity" },
+      { "question": "If a ball is dropped from a height h, how long does it take to reach the ground?", "options": ["√(2h/g)", "√(h/g)", "2h/g", "h/g"], "answer": "√(2h/g)" },
+      { "question": "The range of a projectile is maximum when the angle of projection is?", "options": ["30°", "45°", "60°", "90°"], "answer": "45°" },
+      { "question": "Which of these is not a kinematic equation?", "options": ["v = u + at", "s = ut + 0.5at²", "v² = u² + 2as", "p = mv"], "answer": "p = mv" },
+      { "question": "What is the displacement of a car that travels one full lap on a circular track of radius R?", "options": ["2πR", "πR", "R", "0"], "answer": "0" },
+      { "question": "Deceleration is also known as?", "options": ["Positive acceleration", "Negative acceleration", "Constant acceleration", "Zero acceleration"], "answer": "Negative acceleration" },
+      { "question": "In uniform circular motion, which quantity is constant?", "options": ["Velocity", "Acceleration", "Speed", "Displacement"], "answer": "Speed" },
+      { "question": "The motion of a pendulum is an example of?", "options": ["Linear motion", "Circular motion", "Oscillatory motion", "Random motion"], "answer": "Oscillatory motion" },
+      { "question": "What is the path of a projectile fired from the ground?", "options": ["Straight line", "Circle", "Ellipse", "Parabola"], "answer": "Parabola" },
+      { "question": "What does a horizontal line on a distance-time graph indicate?", "options": ["Constant speed", "Constant velocity", "Object at rest", "Uniform acceleration"], "answer": "Object at rest" },
+      { "question": "Can an object have zero velocity and still be accelerating?", "options": ["Yes", "No", "Only in a vacuum", "Only at the equator"], "answer": "Yes" }
+    ],
+    "laws-of-motion": [
+      { "question": "Newton's first law is also called?", "options": ["Law of inertia", "Law of action", "Law of force", "Law of gravity"], "answer": "Law of inertia" },
+      { "question": "F = ma represents which law?", "options": ["First", "Second", "Third", "Zeroth"], "answer": "Second" },
+      { "question": "Action and reaction are", "options": ["Equal and opposite", "Equal and same direction", "Unequal", "Unrelated"], "answer": "Equal and opposite" },
+      { "question": "Unit of force is", "options": ["Joule", "Newton", "Watt", "Pascal"], "answer": "Newton" },
+      { "question": "1 N equals", "options": ["1 kg m/s", "1 kg m/s²", "1 m/s²", "1 kg/s"], "answer": "1 kg m/s²" },
+      { "question": "Momentum is defined as", "options": ["m/a", "ma", "mv", "v/m"], "answer": "mv" },
+      { "question": "Impulse equals change in", "options": ["Force", "Energy", "Momentum", "Velocity"], "answer": "Momentum" },
+      { "question": "Friction is a force that", "options": ["Aids motion", "Opposes relative motion", "Is always zero", "Is conservative"], "answer": "Opposes relative motion" },
+      { "question": "Static friction is", "options": ["< kinetic", "> kinetic", "= kinetic", "Unrelated"], "answer": "> kinetic" },
+      { "question": "Coefficient of friction is", "options": ["Dimensionless", "Has dimensions", "kg m/s²", "N s/m"], "answer": "Dimensionless" },
+      { "question": "A body with no net force has", "options": ["Zero acceleration", "Zero velocity", "Infinite velocity", "Zero mass"], "answer": "Zero acceleration" },
+      { "question": "Inertia depends on", "options": ["Velocity", "Mass", "Force", "Power"], "answer": "Mass" },
+      { "question": "Third law pairs act on", "options": ["Same body", "Different bodies", "Internal parts", "None"], "answer": "Different bodies" },
+      { "question": "Tension in a massless string is", "options": ["Zero", "Same throughout", "Max at ends", "Undefined"], "answer": "Same throughout" },
+      { "question": "Unit of momentum is", "options": ["N", "J", "kg m/s", "W"], "answer": "kg m/s" },
+      { "question": "A net external force causes", "options": ["No change", "Change in momentum", "Change in mass", "Change in temperature"], "answer": "Change in momentum" },
+      { "question": "Normal reaction acts", "options": ["Parallel to surface", "Perpendicular to surface", "At angle", "Along gravity"], "answer": "Perpendicular to surface" },
+      { "question": "Unit of pressure is", "options": ["W", "Pa", "J", "N"], "answer": "Pa" },
+      { "question": "If F=0, velocity is", "options": ["Always zero", "Constant", "Increasing", "Decreasing"], "answer": "Constant" },
+      { "question": "Rocket propulsion is based on", "options": ["First law", "Second law", "Third law", "Zeroth law"], "answer": "Third law" },
+      { "question": "Kinetic friction acts when bodies are", "options": ["At rest", "In relative motion", "Rigidly fixed", "Far apart"], "answer": "In relative motion" },
+      { "question": "Limiting friction is the", "options": ["Min static friction", "Max static friction", "Avg static friction", "Kinetic friction"], "answer": "Max static friction" },
+      { "question": "A free-body diagram helps find", "options": ["Masses", "Forces", "Temperatures", "Charges"], "answer": "Forces" },
+      { "question": "Work done by friction is usually", "options": ["Positive", "Negative", "Zero", "Infinite"], "answer": "Negative" },
+      { "question": "Resultant of forces is", "options": ["Scalar sum", "Vector sum", "Product", "Ratio"], "answer": "Vector sum" },
+      { "question": "For uniform circular motion, net force is", "options": ["Zero", "Radial inward", "Radial outward", "Tangential"], "answer": "Radial inward" },
+      { "question": "Mass and weight are", "options": ["Same", "Different", "Unitless", "Vectors"], "answer": "Different" },
+      { "question": "Unit of work is", "options": ["N", "J", "W", "Pa"], "answer": "J" },
+      { "question": "Net force zero implies", "options": ["Equilibrium", "Acceleration", "Explosion", "Heating"], "answer": "Equilibrium" },
+      { "question": "Momentum conservation holds for", "options": ["Open systems", "Closed isolated systems", "Heated systems", "Rotating frames"], "answer": "Closed isolated systems" }
+    ]
+  }
+}

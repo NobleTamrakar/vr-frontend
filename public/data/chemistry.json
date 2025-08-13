@@ -1,0 +1,51 @@
+{
+  "topics": [
+    { "id": "atomic-structure", "name": "Atomic Structure", "description": "Subatomic particles, isotopes, electronic configuration." },
+    { "id": "chemical-bonding", "name": "Chemical Bonding", "description": "Ionic, covalent, coordinate bonds; VSEPR; hybridization." },
+    { "id": "states-of-matter", "name": "States of Matter", "description": "Gases, liquids, solids; gas laws; kinetic theory." },
+    { "id": "thermodynamics", "name": "Thermodynamics", "description": "First law, enthalpy, entropy, Gibbs free energy." },
+    { "id": "chemical-equilibrium", "name": "Chemical Equilibrium", "description": "Le Chatelier, equilibrium constant, reaction quotient." },
+    { "id": "acids-bases", "name": "Acids and Bases", "description": "pH, pKa, strong/weak acids and bases, buffers." },
+    { "id": "organic-basics", "name": "Organic Chemistry Basics", "description": "Nomenclature, isomerism, reaction mechanisms." }
+  ],
+  "quizzes": {
+    "atomic-structure": [
+      { "question": "Which particle has a negative charge?", "options": ["Proton", "Neutron", "Electron", "Alpha"], "answer": "Electron" },
+      { "question": "Mass number is equal to?", "options": ["Protons", "Neutrons", "Protons + Neutrons", "Electrons"], "answer": "Protons + Neutrons" },
+      { "question": "Isotopes differ in?", "options": ["Protons", "Neutrons", "Electrons", "Charge"], "answer": "Neutrons" },
+      { "question": "The nucleus was discovered by?", "options": ["Dalton", "Thomson", "Rutherford", "Bohr"], "answer": "Rutherford" },
+      { "question": "Which model introduced quantized orbits?", "options": ["Plum pudding", "Rutherford", "Bohr", "Quantum mechanical"], "answer": "Bohr" },
+      { "question": "Electronic configuration of Na (Z=11) is?", "options": ["1s2 2s2 2p6 3s1", "1s2 2s2 2p5", "[Ne]3s2", "[He]2s2 2p6 3s1"], "answer": "1s2 2s2 2p6 3s1" },
+      { "question": "Which is not an isotope of hydrogen?", "options": ["Protium", "Deuterium", "Tritium", "Helium"], "answer": "Helium" },
+      { "question": "Orbital is defined as?", "options": ["Path of electron", "Region of high probability", "Exact location", "Nucleus shell"], "answer": "Region of high probability" },
+      { "question": "Pauli exclusion principle states?", "options": ["No two electrons have same four quantum numbers", "Electrons pair with parallel spins", "Lowest energy filled last", "Orbitals fill randomly"], "answer": "No two electrons have same four quantum numbers" },
+      { "question": "Hund's rule concerns?", "options": ["Spin pairing first", "Maximum multiplicity", "Energy ordering", "Shielding"], "answer": "Maximum multiplicity" },
+      { "question": "The s-orbital is", "options": ["Spherical", "Dumbbell", "Clover", "Planar"], "answer": "Spherical" },
+      { "question": "Number of orbitals in p-subshell?", "options": ["1", "2", "3", "6"], "answer": "3" },
+      { "question": "Magnetic quantum number (m) describes?", "options": ["Size", "Shape", "Orientation", "Spin"], "answer": "Orientation" },
+      { "question": "Aufbau principle states electrons fill", "options": ["Highest energy first", "Lowest energy first", "Randomly", "Outer shell first"], "answer": "Lowest energy first" },
+      { "question": "Which has maximum penetration?", "options": ["s", "p", "d", "f"], "answer": "s" },
+      { "question": "Isobars have same", "options": ["Atomic number", "Mass number", "Electrons", "Protons"], "answer": "Mass number" },
+      { "question": "Who discovered electron?", "options": ["Rutherford", "Thomson", "Chadwick", "Bohr"], "answer": "Thomson" },
+      { "question": "Neutron was discovered by?", "options": ["Rutherford", "Chadwick", "Goldstein", "Millikan"], "answer": "Chadwick" },
+      { "question": "Spin quantum number values are", "options": ["0,1", "+1/2 or -1/2", "1, -1", "2, -2"], "answer": "+1/2 or -1/2" },
+      { "question": "Shape of d-orbitals is mostly", "options": ["Spherical", "Dumbbell", "Cloverleaf", "Linear"], "answer": "Cloverleaf" },
+      { "question": "Which has same electronic configuration as Ne?", "options": ["Na+", "Cl", "O", "F"], "answer": "Na+" },
+      { "question": "Ions with same electrons are called", "options": ["Isotopes", "Isoelectronic", "Isobars", "Isotones"], "answer": "Isoelectronic" },
+      { "question": "Quantum mechanical model is based on", "options": ["Classical paths", "Wave mechanics", "Planetary orbits", "Lattice model"], "answer": "Wave mechanics" },
+      { "question": "Principal quantum number (n) indicates", "options": ["Shape", "Size/energy level", "Orientation", "Spin"], "answer": "Size/energy level" },
+      { "question": "For 3p subshell, n and l are", "options": ["3,0", "3,1", "2,1", "3,2"], "answer": "3,1" },
+      { "question": "Which is not electromagnetic radiation?", "options": ["X-rays", "Microwaves", "Sound", "Infrared"], "answer": "Sound" },
+      { "question": "Most abundant hydrogen isotope is", "options": ["Protium", "Deuterium", "Tritium", "All equal"], "answer": "Protium" },
+      { "question": "Effective nuclear charge increases across a period due to", "options": ["Shielding increase", "Protons increase with similar shielding", "Electrons added to higher n", "Nucleus shrinks"], "answer": "Protons increase with similar shielding" },
+      { "question": "Which pair are isoelectronic?", "options": ["Na, K", "Ne, Na+", "Cl, Ar", "O, F"], "answer": "Ne, Na+" },
+      { "question": "Maximum electrons in an orbital?", "options": ["1", "2", "3", "4"], "answer": "2" }
+    ],
+    "chemical-bonding": [],
+    "states-of-matter": [],
+    "thermodynamics": [],
+    "chemical-equilibrium": [],
+    "acids-bases": [],
+    "organic-basics": []
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "topics": [
+    { "id": "cell-biology", "name": "Cell Biology", "description": "Cell structure, organelles, membrane transport, cell cycle." },
+    { "id": "genetics", "name": "Genetics", "description": "Mendelian genetics, inheritance patterns, DNA, RNA, gene expression." },
+    { "id": "human-physiology", "name": "Human Physiology", "description": "Digestive, respiratory, circulatory, nervous systems." },
+    { "id": "ecology", "name": "Ecology", "description": "Ecosystems, biomes, food chains, energy flow." }
+  ],
+  "quizzes": {
+    "cell-biology": [
+      { "question": "Cell is the basic unit of", "options": ["Matter", "Life", "Energy", "Atoms"], "answer": "Life" },
+      { "question": "Powerhouse of the cell is", "options": ["Nucleus", "Mitochondria", "Golgi", "Ribosome"], "answer": "Mitochondria" },
+      { "question": "Site of protein synthesis", "options": ["Ribosomes", "Lysosomes", "Peroxisomes", "Centrioles"], "answer": "Ribosomes" },
+      { "question": "Plant cell wall is made of", "options": ["Chitin", "Cellulose", "Peptidoglycan", "Lignin"], "answer": "Cellulose" },
+      { "question": "Fluid mosaic model refers to", "options": ["Cell wall", "Plasma membrane", "Cytoskeleton", "Chloroplast"], "answer": "Plasma membrane" },
+      { "question": "Organelle for photosynthesis", "options": ["Mitochondria", "Chloroplast", "Golgi", "ER"], "answer": "Chloroplast" },
+      { "question": "Genetic material in prokaryotes is", "options": ["Linear DNA", "Circular DNA", "RNA only", "Protein"], "answer": "Circular DNA" },
+      { "question": "Rough ER is studded with", "options": ["Ribosomes", "Lysosomes", "Peroxisomes", "Centrioles"], "answer": "Ribosomes" },
+      { "question": "Golgi apparatus function", "options": ["Energy production", "Protein modification and packaging", "DNA replication", "Detoxification"], "answer": "Protein modification and packaging" },
+      { "question": "Lysosomes contain", "options": ["Photosynthetic pigments", "Hydrolytic enzymes", "Hormones", "Ribosomal RNA"], "answer": "Hydrolytic enzymes" },
+      { "question": "Cytoskeleton components include", "options": ["Microtubules, microfilaments, intermediate filaments", "DNA, RNA, protein", "Chitin, cellulose", "Actin only"], "answer": "Microtubules, microfilaments, intermediate filaments" },
+      { "question": "Primary role of mitochondria", "options": ["ATP production", "Protein synthesis", "Lipid synthesis", "DNA storage"], "answer": "ATP production" },
+      { "question": "Osmosis is movement of", "options": ["Solute across membrane", "Water across semipermeable membrane", "Gas across membrane", "Ions via channel"], "answer": "Water across semipermeable membrane" },
+      { "question": "Active transport requires", "options": ["No energy", "ATP", "Sunlight", "O2"], "answer": "ATP" },
+      { "question": "Movement down concentration gradient is", "options": ["Active transport", "Diffusion", "Endocytosis", "Exocytosis"], "answer": "Diffusion" },
+      { "question": "Phase where DNA replicates", "options": ["G1", "S", "G2", "M"], "answer": "S" },
+      { "question": "M phase includes", "options": ["Mitosis only", "Cytokinesis only", "Mitosis and cytokinesis", "Interphase"], "answer": "Mitosis and cytokinesis" },
+      { "question": "Organelle responsible for detoxification", "options": ["Rough ER", "Smooth ER", "Golgi", "Nucleus"], "answer": "Smooth ER" },
+      { "question": "Ribosomes are made of", "options": ["DNA and protein", "RNA and protein", "Lipid and protein", "Carbohydrate"], "answer": "RNA and protein" },
+      { "question": "Centrioles are involved in", "options": ["Photosynthesis", "Cell division spindle formation", "Protein synthesis", "ATP production"], "answer": "Cell division spindle formation" },
+      { "question": "Which is present only in plant cells?", "options": ["Cell wall", "Mitochondria", "Ribosomes", "Nucleus"], "answer": "Cell wall" },
+      { "question": "Cristae are folds of", "options": ["Chloroplast", "Mitochondrial inner membrane", "Golgi", "ER"], "answer": "Mitochondrial inner membrane" },
+      { "question": "Thylakoids are present in", "options": ["Mitochondria", "Chloroplast", "Lysosomes", "Peroxisomes"], "answer": "Chloroplast" },
+      { "question": "Function of peroxisomes", "options": ["Protein synthesis", "Beta-oxidation and detoxification", "Photosynthesis", "Glycolysis"], "answer": "Beta-oxidation and detoxification" },
+      { "question": "Primary component of cell membrane", "options": ["Cellulose", "Phospholipids", "Chitin", "Peptidoglycan"], "answer": "Phospholipids" },
+      { "question": "Which is semi-autonomous?", "options": ["Nucleus", "Mitochondria", "Golgi", "Ribosome"], "answer": "Mitochondria" },
+      { "question": "Plant vacuole maintains", "options": ["Genome", "Turgor pressure", "ATP", "Ribosomes"], "answer": "Turgor pressure" },
+      { "question": "DNA replication is", "options": ["Conservative", "Semi-conservative", "Dispersive", "Random"], "answer": "Semi-conservative" },
+      { "question": "Cholesterol in membranes", "options": ["Decreases fluidity at high T", "Increases fluidity at high T", "No effect", "Toxic"], "answer": "Decreases fluidity at high T" },
+      { "question": "Organelle sorting and shipping center", "options": ["Nucleus", "Golgi apparatus", "Lysosome", "Peroxisome"], "answer": "Golgi apparatus" }
+    ],
+    "genetics": [],
+    "human-physiology": [],
+    "ecology": []
+  }
+}
